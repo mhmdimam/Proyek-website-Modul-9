@@ -159,4 +159,4 @@ Tipografi: **Fraunces** untuk heading, **Manrope** untuk body. Animasi memakai e
 
 ## Lisensi
 
-Dibuat untuk keperluan pembelajaran. Silakan gunakan dan modifikasi sesuai kebutuhan.
+Dibuat untuk keperluan pembelajaran.

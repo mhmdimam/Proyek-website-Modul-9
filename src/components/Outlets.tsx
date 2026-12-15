@@ -38,7 +38,7 @@ export function Outlets() {
   return (
     <section
       id="lokasi"
-      className="relative scroll-mt-20 overflow-hidden bg-[#F2EAE0] py-20 sm:py-28"
+      className="relative scroll-mt-0 overflow-hidden bg-[#F2EAE0] py-20 sm:py-28"
     >
       <div
         aria-hidden="true"
@@ -96,7 +96,7 @@ export function Outlets() {
                       isActive ? "text-cream/45" : "text-muted/60",
                     )}
                   >
-                    Â· {outlet.area}
+                    · {outlet.area}
                   </span>
                 </span>
               </button>
@@ -162,7 +162,7 @@ export function Outlets() {
                     <div className="grid flex-1 gap-x-6 gap-y-1.5 sm:grid-cols-2">
                       <div>
                         <p className="text-[9px] font-extrabold uppercase tracking-[0.12em] text-muted/70">
-                          Senin â Jumat
+                          Senin – Jumat
                         </p>
                         <p className="mt-0.5 text-[11.5px] font-semibold text-espresso">
                           {activeOutlet.weekdayHours}
@@ -170,7 +170,7 @@ export function Outlets() {
                       </div>
                       <div>
                         <p className="text-[9px] font-extrabold uppercase tracking-[0.12em] text-muted/70">
-                          Sabtu â Minggu
+                          Sabtu – Minggu
                         </p>
                         <p className="mt-0.5 text-[11.5px] font-semibold text-espresso">
                           {activeOutlet.weekendHours}
@@ -325,7 +325,7 @@ export function Outlets() {
                     Kopi Lekoh
                   </p>
                   <p className="mt-0.5 text-[11px] font-bold text-cream">
-                    {activeOutlet.name} Â· {activeOutlet.area}
+                    {activeOutlet.name} · {activeOutlet.area}
                   </p>
                 </div>
 

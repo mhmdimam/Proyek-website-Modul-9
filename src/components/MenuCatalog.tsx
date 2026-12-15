@@ -71,7 +71,7 @@ export function MenuCatalog({ onCustomize }: MenuCatalogProps) {
   return (
     <section
       id="menu"
-      className="relative scroll-mt-20 overflow-hidden bg-cream py-20 sm:py-28"
+      className="relative scroll-mt-0 overflow-hidden bg-cream py-20 sm:py-28"
     >
       <div
         aria-hidden="true"

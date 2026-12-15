@@ -11,7 +11,7 @@ export function Hero() {
   return (
     <section
       id="beranda"
-      className="relative isolate overflow-hidden bg-cream"
+      className="relative isolate scroll-mt-[72px] overflow-hidden bg-cream"
     >
       <div
         aria-hidden="true"
@@ -26,7 +26,7 @@ export function Hero() {
         className="absolute inset-0 bg-grain opacity-60"
       />
 
-      <div className="relative mx-auto grid w-full max-w-6xl items-center gap-12 px-5 pb-16 pt-12 sm:px-8 sm:pt-16 lg:grid-cols-[1.03fr_0.97fr] lg:gap-6 lg:pb-24 lg:pt-20">
+      <div className="relative mx-auto grid w-full max-w-6xl items-center gap-12 px-5 pb-16 pt-6 sm:px-8 sm:pt-8 lg:grid-cols-[1.03fr_0.97fr] lg:gap-6 lg:pb-24 lg:pt-10">
         <div className="max-w-2xl">
           <motion.div
             initial={{ opacity: 0, y: 14 }}

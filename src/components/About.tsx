@@ -54,7 +54,7 @@ export function About() {
   return (
     <section
       id="tentang"
-      className="relative scroll-mt-24 overflow-hidden bg-cream py-20 sm:py-28"
+      className="relative scroll-mt-0 overflow-hidden bg-cream py-20 sm:py-28"
     >
       <div
         aria-hidden="true"
@@ -107,18 +107,40 @@ export function About() {
                 bukan sekadar resep.”
               </p>
 
-              <div className="mt-5 flex items-center gap-2.5">
-                <span className="grid h-9 w-9 place-items-center rounded-full bg-caramel font-display text-sm font-bold text-white">
-                  K
-                </span>
-                <span>
-                  <span className="block text-xs font-bold text-cream">
-                    Lekoh
+              <div className="mt-5 flex items-center justify-between gap-3">
+                <div className="flex min-w-0 items-center gap-2.5">
+                  <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-caramel font-display text-sm font-bold text-white">
+                    K
                   </span>
-                  <span className="block text-[10px] text-cream/50">
-                    Founder & Head Barista
+                  <span className="min-w-0">
+                    <span className="block text-xs font-bold text-cream">
+                      Lekoh
+                    </span>
+                    <span className="block text-[10px] leading-4 text-cream/50">
+                      Founder & Head Barista
+                    </span>
                   </span>
-                </span>
+                </div>
+
+                <motion.div
+                  initial={{ opacity: 0, y: 8, rotate: 2 }}
+                  whileInView={{ opacity: 1, y: 0, rotate: 2 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: 0.35, duration: 0.45 }}
+                  className="relative z-10 w-[188px] shrink-0 rounded-2xl border border-espresso/10 bg-paper p-3 shadow-card"
+                >
+                  <div className="flex items-center gap-2">
+                    <span className="grid h-8 w-8 place-items-center rounded-full bg-matcha-light text-matcha">
+                      <BadgeCheck className="h-4 w-4" />
+                    </span>
+                    <span className="text-[11px] font-bold text-espresso">
+                      Local first
+                    </span>
+                  </div>
+                  <p className="mt-2 text-[9.5px] leading-4 text-muted">
+                    Biji, susu, dan pastry dipilih dari mitra lokal.
+                  </p>
+                </motion.div>
               </div>
 
               <div className="mt-9 grid grid-cols-2 gap-3 border-t border-cream/10 pt-6">
@@ -144,25 +166,6 @@ export function About() {
             </div>
           </div>
 
-          <motion.div
-            initial={{ opacity: 0, y: 12, rotate: 2 }}
-            whileInView={{ opacity: 1, y: 0, rotate: 2 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.35, duration: 0.45 }}
-            className="absolute -right-2 top-[38%] hidden w-[188px] rounded-2xl border border-espresso/10 bg-paper p-4 shadow-card sm:block"
-          >
-            <div className="flex items-center gap-2">
-              <span className="grid h-8 w-8 place-items-center rounded-full bg-matcha-light text-matcha">
-                <BadgeCheck className="h-4 w-4" />
-              </span>
-              <span className="text-[11px] font-bold text-espresso">
-                Local first
-              </span>
-            </div>
-            <p className="mt-2.5 text-[10px] leading-4 text-muted">
-              Biji, susu, dan pastry dipilih dari mitra lokal.
-            </p>
-          </motion.div>
         </motion.div>
 
         <motion.div

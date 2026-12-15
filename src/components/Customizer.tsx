@@ -166,7 +166,7 @@ export function Customizer({ requestedBase }: CustomizerProps) {
   return (
     <section
       id="racik"
-      className="relative scroll-mt-20 overflow-hidden bg-[#F2EAE0] py-20 sm:py-28"
+      className="relative scroll-mt-0 overflow-hidden bg-[#F2EAE0] py-20 sm:py-28"
     >
       <div
         aria-hidden="true"

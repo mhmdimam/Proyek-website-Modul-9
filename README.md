@@ -29,6 +29,10 @@ Seluruh ilustrasi dibuat dengan **inline SVG**, tanpa aset gambar eksternal, seh
 - **Responsif penuh** dari mobile sampai desktop, termasuk navigasi mobile.
 - **Aksesibilitas dasar**: label ARIA, focus state, dukungan `prefers-reduced-motion`, dan navigasi keyboard untuk modal (Esc).
 
+## Live Deployment
+
+[Buka aplikasi Kopi Lekoh di Vercel](https://kopilekoh.vercel.app)
+
 ## Tech Stack
 
 | Kategori | Teknologi |
